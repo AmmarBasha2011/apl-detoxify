@@ -2,7 +2,7 @@
   "name": "detoxify",
   "package": "detoxify",
   "version": "1.0.0",
-  "title": "مكتبة detoxify — مكتبة detoxify للغة APL للغة APL",
+  "title": "مكتبة detoxify للغة APL",
   "description": "مكتبة detoxify للغة APL. كلمات عربية للغة APL تلف حزمة detoxify.",
   "entry": "detoxify_funcs.py",
   "license": "PSF-2.0",
